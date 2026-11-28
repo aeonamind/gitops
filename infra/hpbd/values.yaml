@@ -1,7 +1,7 @@
 # Image built by CI (see hpbd repo). Pin a tag in prod instead of :latest.
 image:
   repository: aeonamind/hpbd
-  tag: 6f8b62da6cd20d2af85a297da7f3ca6622118201
+  tag: 8af361301a42416fac7231dbae8bb972f93c16cb
   pullPolicy: IfNotPresent
   # Uses the namespace-wide dockerhub-secret (created by the sound-bot app) for image pulls.
   pullSecrets:
