@@ -1,0 +1,6 @@
+apiVersion: v2
+name: wobble-isles
+description: Wobble Isles game server (Colyseus) that also serves the web client
+type: application
+version: 0.1.0
+appVersion: "0.4.0"
