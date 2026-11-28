@@ -2,7 +2,7 @@
 # also bumps image.tag here to the commit SHA. Nothing is deployed while the tag is empty.
 image:
   repository: aeonamind/wobble-isles
-  tag: "37a41195d04cdc122f53fd3f1fbac0edab8511a3"
+  tag: "2bfd26408863650e34b3fa1402adf6139e28c42b"
   pullPolicy: IfNotPresent
   # Uses the namespace-wide dockerhub-secret for image pulls.
   pullSecrets:
