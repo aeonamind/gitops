@@ -1,0 +1,30 @@
+# Image built and pushed by CI (aeonamind/wobble-isles, .github/workflows/deploy.yml), which
+# also bumps image.tag here to the commit SHA. Nothing is deployed while the tag is empty.
+image:
+  repository: aeonamind/wobble-isles
+  tag: ""
+  pullPolicy: IfNotPresent
+  # Uses the namespace-wide dockerhub-secret for image pulls.
+  pullSecrets:
+    - name: dockerhub-secret
+
+# Rooms live in memory: one replica, and Recreate so two servers never split players.
+replicas: 1
+
+service:
+  type: ClusterIP
+  port: 2567
+
+# Plain HTTP at the edge; Cloudflare terminates HTTPS/WSS (same as lessgames).
+ingress:
+  enabled: true
+  className: traefik
+  host: wobble.eugenebox.uk
+  annotations: {}
+
+resources:
+  requests:
+    cpu: 250m
+    memory: 256Mi
+  limits:
+    memory: 768Mi
