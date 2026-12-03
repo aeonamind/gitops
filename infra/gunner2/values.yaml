@@ -1,7 +1,7 @@
 # Image built by CI (see gunner2 repo), tag bumped automatically on push to main.
 image:
   repository: aeonamind/gunner2
-  tag: a1c0749812494619f7204aba867d610462838a5f
+  tag: 9c133504c01335116d73305959e48f14dd6cf48b
   pullPolicy: IfNotPresent
   # Uses the namespace-wide dockerhub-secret for image pulls.
   pullSecrets:
