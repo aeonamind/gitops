@@ -4,7 +4,7 @@
 # Image built by CI (see sound-bot repo). Pin a tag in prod instead of :latest.
 image:
   repository: aeonamind/sound-bot
-  tag: 8f690b3ea2fe79bd0f5a3744de55eef790dac299
+  tag: 465c3bca29af119b99309963afeb7fb27b67be0d
   pullPolicy: IfNotPresent
   pullSecrets:
     - name: dockerhub-secret
